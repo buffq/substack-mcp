@@ -1,0 +1,1025 @@
+{
+  "posts": [
+    {
+      "id": 226532625,
+      "editor_v2": false,
+      "publication_id": 10845,
+      "title": "The management training you never got",
+      "social_title": null,
+      "search_engine_title": null,
+      "search_engine_description": null,
+      "type": "newsletter",
+      "slug": "the-management-training-you-never",
+      "post_date": "2026-12-08T14:31:17.801Z",
+      "audience": "only_paid",
+      "podcast_duration": null,
+      "video_upload_id": null,
+      "podcast_upload_id": null,
+      "write_comment_permissions": "only_paid",
+      "should_send_free_preview": true,
+      "free_unlock_required": false,
+      "default_comment_sort": null,
+      "canonical_url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+      "section_id": null,
+      "top_exclusions": [],
+      "pins": [],
+      "is_section_pinned": false,
+      "section_slug": null,
+      "section_name": null,
+      "reactions": {
+        "❤": 303
+      },
+      "restacks": 8,
+      "restacked_post_id": null,
+      "restacked_post_slug": null,
+      "restacked_pub_name": null,
+      "restacked_pub_logo_url": null,
+      "subtitle": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!xBda!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2758387c-d95d-4665-8f3e-04381a049074_1456x970.png",
+      "cover_image_is_square": false,
+      "cover_image_is_explicit": false,
+      "podcast_url": null,
+      "videoUpload": null,
+      "podcastFields": {
+        "post_id": 226532625,
+        "podcast_episode_number": null,
+        "podcast_season_number": null,
+        "podcast_episode_type": null,
+        "should_syndicate_to_other_feed": null,
+        "syndicate_to_section_id": null,
+        "hide_from_feed": false,
+        "free_podcast_url": null,
+        "free_podcast_duration": null,
+        "preview_contains_ad": false,
+        "was_imported_self_serve_sync": false,
+        "draft_free_podcast_url": null,
+        "draft_free_podcast_duration": null
+      },
+      "podcast_preview_upload_id": null,
+      "podcastUpload": null,
+      "podcastPreviewUpload": null,
+      "voiceover_upload_id": null,
+      "voiceoverUpload": null,
+      "has_voiceover": false,
+      "description": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+      "body_json": null,
+      "body_html": null,
+      "has_dynamic_content": false,
+      "truncated_body_text": "👋 Hey there, I’m Lenny. Each week, I share deeply researched product, growth, and career advice. For more: Lenny’s Jobs | Lenny’s Podcast | My favorite AI/PM courses",
+      "wordcount": 4357,
+      "post_preview_limit": 1000,
+      "language": "en",
+      "postTags": [
+        {
+          "id": "098d55d2-7f61-428b-a147-93a881ce423e",
+          "publication_id": 10845,
+          "name": "Career",
+          "slug": "career",
+          "hidden": false
+        },
+        {
+          "id": "bed7433d-20ae-4c2a-93a3-82569d1db881",
+          "publication_id": 10845,
+          "name": "Management",
+          "slug": "management",
+          "hidden": false
+        }
+      ],
+      "teaser_post_eligible": true,
+      "postCountryBlocks": [],
+      "disable_drop_cap": false,
+      "cover_image_crop": null,
+      "headlineTest": null,
+      "coverImagePalette": {
+        "Vibrant": {
+          "rgb": [
+            239,
+            172,
+            29
+          ],
+          "population": 228
+        },
+        "DarkVibrant": {
+          "rgb": [
+            130,
+            96,
+            14
+          ],
+          "population": 28
+        },
+        "LightVibrant": {
+          "rgb": [
+            252,
+            204,
+            124
+          ],
+          "population": 9
+        },
+        "Muted": {
+          "rgb": [
+            158,
+            133,
+            113
+          ],
+          "population": 237
+        },
+        "DarkMuted": {
+          "rgb": [
+            62,
+            52,
+            40
+          ],
+          "population": 200
+        },
+        "LightMuted": {
+          "rgb": [
+            202,
+            188,
+            175
+          ],
+          "population": 31
+        }
+      },
+      "publishedBylines": [
+        {
+          "id": 2369773,
+          "name": "Johnathan Nightingale",
+          "handle": "johnathannightingale",
+          "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/7b8ea792-1a66-4d2f-9e1a-62fb7bfaa254_2000x2000.jpeg",
+          "bio": "I'm working on your boss. https://worldsbestnewsletter.com/",
+          "profile_set_up_at": "2022-07-12T15:55:29.499Z",
+          "reader_installed_at": null,
+          "is_guest": true,
+          "bestseller_tier": null,
+          "status": null,
+          "primaryPublicationId": 12526813,
+          "primaryPublicationName": "Johnathan Nightingale",
+          "primaryPublicationUrl": "https://johnathannightingale.substack.com",
+          "primaryPublicationSubscribeUrl": "https://johnathannightingale.substack.com/subscribe?"
+        },
+        {
+          "id": 1513263,
+          "name": "Melissa Nightingale",
+          "handle": "melissanightingale",
+          "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/6b61f421-e2ba-43bb-a418-e32d6b36ccb4_2000x2000.jpeg",
+          "bio": "i build better bosses. https://worldsbestnewsletter.com/",
+          "profile_set_up_at": "2023-05-16T17:06:14.383Z",
+          "reader_installed_at": null,
+          "is_guest": true,
+          "bestseller_tier": null,
+          "status": null,
+          "primaryPublicationId": 12526779,
+          "primaryPublicationName": "Melissa Nightingale",
+          "primaryPublicationUrl": "https://melissanightingale.substack.com",
+          "primaryPublicationSubscribeUrl": "https://melissanightingale.substack.com/subscribe?"
+        }
+      ],
+      "reaction": null,
+      "reaction_count": 303,
+      "comment_count": 2,
+      "child_comment_count": 1,
+      "audio_items": [
+        {
+          "post_id": 226532625,
+          "voice_id": "en-US-AlloyTurboMultilingualNeural",
+          "audio_url": null,
+          "type": "tts",
+          "status": "paywalled"
+        }
+      ],
+      "is_geoblocked": false,
+      "hidden": true,
+      "tts_on_demand": false,
+      "vg_wort_pixel_url": null,
+      "is_editor_preview": false,
+      "hasCashtag": false
+    },
+    {
+      "id": 222701104,
+      "editor_v2": false,
+      "publication_id": 10845,
+      "title": "Be brief. Be brilliant. Be gone.",
+      "social_title": null,
+      "search_engine_title": null,
+      "search_engine_description": null,
+      "type": "newsletter",
+      "slug": "be-brief-be-brilliant-be-gone",
+      "post_date": "2026-12-01T14:03:50.420Z",
+      "audience": "only_paid",
+      "podcast_duration": null,
+      "video_upload_id": null,
+      "podcast_upload_id": null,
+      "write_comment_permissions": "only_paid",
+      "should_send_free_preview": true,
+      "free_unlock_required": false,
+      "default_comment_sort": null,
+      "canonical_url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+      "section_id": null,
+      "top_exclusions": [],
+      "pins": [],
+      "is_section_pinned": false,
+      "section_slug": null,
+      "section_name": null,
+      "reactions": {
+        "❤": 371
+      },
+      "restacks": 18,
+      "restacked_post_id": null,
+      "restacked_post_slug": null,
+      "restacked_pub_name": null,
+      "restacked_pub_logo_url": null,
+      "subtitle": "How to communicate effectively to executives in high-stakes situations",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!MGZT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a0d0cd4-7a2a-4a1d-b479-3fbad6245669_1456x970.png",
+      "cover_image_is_square": false,
+      "cover_image_is_explicit": false,
+      "podcast_url": null,
+      "videoUpload": null,
+      "podcastFields": {
+        "post_id": 222701104,
+        "podcast_episode_number": null,
+        "podcast_season_number": null,
+        "podcast_episode_type": null,
+        "should_syndicate_to_other_feed": null,
+        "syndicate_to_section_id": null,
+        "hide_from_feed": false,
+        "free_podcast_url": null,
+        "free_podcast_duration": null,
+        "preview_contains_ad": false,
+        "was_imported_self_serve_sync": false,
+        "draft_free_podcast_url": null,
+        "draft_free_podcast_duration": null
+      },
+      "podcast_preview_upload_id": null,
+      "podcastUpload": null,
+      "podcastPreviewUpload": null,
+      "voiceover_upload_id": null,
+      "voiceoverUpload": null,
+      "has_voiceover": false,
+      "description": "How to communicate effectively to executives in high-stakes situations",
+      "body_json": null,
+      "body_html": null,
+      "has_dynamic_content": false,
+      "truncated_body_text": "👋 Hey there, I’m Lenny. Each week, I share deeply researched product, growth, and career advice. For more: Lenny’s Jobs | Lenny’s Podcast | Lennybot | How I AI | Become an AI-Native Builder and my other favorite AI/PM courses.",
+      "wordcount": 5860,
+      "post_preview_limit": 1000,
+      "language": "en",
+      "postTags": [],
+      "teaser_post_eligible": true,
+      "postCountryBlocks": [],
+      "disable_drop_cap": false,
+      "cover_image_crop": null,
+      "headlineTest": null,
+      "coverImagePalette": {
+        "Vibrant": {
+          "rgb": [
+            239,
+            168,
+            27
+          ],
+          "population": 162
+        },
+        "DarkVibrant": {
+          "rgb": [
+            93,
+            68,
+            11
+          ],
+          "population": 37
+        },
+        "LightVibrant": {
+          "rgb": [
+            252,
+            212,
+            179
+          ],
+          "population": 3911
+        },
+        "Muted": {
+          "rgb": [
+            149,
+            127,
+            109
+          ],
+          "population": 167
+        },
+        "DarkMuted": {
+          "rgb": [
+            60,
+            52,
+            44
+          ],
+          "population": 17
+        },
+        "LightMuted": {
+          "rgb": [
+            199,
+            167,
+            142
+          ],
+          "population": 62
+        }
+      },
+      "publishedBylines": [
+        {
+          "id": 120872089,
+          "name": "Yue Zhao",
+          "handle": "yuezhao",
+          "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F337f6d95-8d4d-4cc7-ad21-cf2960798144_896x896.jpeg",
+          "bio": "Yue is a Chief Product & Technology Officer turned executive coach. She helps aspiring executives accelerate their careers and reach the C-suite. Yue worked at Thumbtack, Meta, Instagram, and growth-stage startups. ",
+          "profile_set_up_at": "2023-11-02T12:02:27.441Z",
+          "reader_installed_at": "2024-02-16T21:14:01.717Z",
+          "is_guest": true,
+          "bestseller_tier": null,
+          "status": {
+            "bestsellerTier": null,
+            "subscriberTier": 1,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+              "type": "subscriber",
+              "tier": 1,
+              "accent_colors": null
+            },
+            "subscriber": null
+          },
+          "primaryPublicationId": 2076072,
+          "primaryPublicationName": "The Uncommon Executive",
+          "primaryPublicationUrl": "https://news.theuncommonexecutive.com",
+          "primaryPublicationSubscribeUrl": "https://news.theuncommonexecutive.com/subscribe?"
+        }
+      ],
+      "reaction": null,
+      "reaction_count": 371,
+      "comment_count": 2,
+      "child_comment_count": 2,
+      "audio_items": [
+        {
+          "post_id": 222701104,
+          "voice_id": "en-US-AlloyTurboMultilingualNeural",
+          "audio_url": null,
+          "type": "tts",
+          "status": "paywalled"
+        }
+      ],
+      "is_geoblocked": false,
+      "hidden": true,
+      "tts_on_demand": false,
+      "vg_wort_pixel_url": null,
+      "is_editor_preview": false,
+      "hasCashtag": false
+    },
+    {
+      "id": 224972682,
+      "editor_v2": false,
+      "publication_id": 10845,
+      "title": "35 premium tools free for a year—now with OpenRouter, LangChain, Sentry, TextExpander, and Ploy 💥",
+      "social_title": "35 premium tools free for a year—now with OpenRouter, LangChain, Sentry, TextExpander, and Ploy 💥",
+      "search_engine_title": null,
+      "search_engine_description": null,
+      "type": "newsletter",
+      "slug": "35-premium-tools-free-for-a-yearnow",
+      "post_date": "2026-11-17T18:02:02.477Z",
+      "audience": "everyone",
+      "podcast_duration": null,
+      "video_upload_id": null,
+      "podcast_upload_id": null,
+      "write_comment_permissions": "subscribers",
+      "should_send_free_preview": false,
+      "free_unlock_required": false,
+      "default_comment_sort": null,
+      "canonical_url": "https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow",
+      "section_id": null,
+      "top_exclusions": [],
+      "pins": [],
+      "is_section_pinned": false,
+      "section_slug": null,
+      "section_name": null,
+      "reactions": {
+        "❤": 237
+      },
+      "restacks": 3,
+      "restacked_post_id": null,
+      "restacked_post_slug": null,
+      "restacked_pub_name": null,
+      "restacked_pub_logo_url": null,
+      "subtitle": "Over $40,000 in value, exclusively for Lenny’s Newsletter subscribers",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!_4Bo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e03312c-6e52-4564-9749-ae529a239aff_1456x970.png",
+      "cover_image_is_square": false,
+      "cover_image_is_explicit": false,
+      "podcast_url": null,
+      "videoUpload": null,
+      "podcastFields": {
+        "post_id": 224972682,
+        "podcast_episode_number": null,
+        "podcast_season_number": null,
+        "podcast_episode_type": null,
+        "should_syndicate_to_other_feed": null,
+        "syndicate_to_section_id": null,
+        "hide_from_feed": false,
+        "free_podcast_url": null,
+        "free_podcast_duration": null,
+        "preview_contains_ad": false,
+        "was_imported_self_serve_sync": false,
+        "draft_free_podcast_url": null,
+        "draft_free_podcast_duration": null
+      },
+      "podcast_preview_upload_id": null,
+      "podcastUpload": null,
+      "podcastPreviewUpload": null,
+      "voiceover_upload_id": null,
+      "voiceoverUpload": null,
+      "has_voiceover": false,
+      "description": "Over $40,000 in value, exclusively for Lenny’s Newsletter subscribers",
+      "body_json": null,
+      "body_html": null,
+      "has_dynamic_content": true,
+      "truncated_body_text": "I’m excited to welcome five incredible new partners to the Lenny’s Newsletter Product Pass:",
+      "wordcount": 1758,
+      "post_preview_limit": 1000,
+      "language": "en",
+      "postTags": [],
+      "teaser_post_eligible": true,
+      "postCountryBlocks": [],
+      "disable_drop_cap": false,
+      "cover_image_crop": null,
+      "headlineTest": null,
+      "coverImagePalette": {
+        "Vibrant": {
+          "rgb": [
+            247,
+            178,
+            27
+          ],
+          "population": 931
+        },
+        "DarkVibrant": {
+          "rgb": [
+            92,
+            68,
+            10
+          ],
+          "population": 192
+        },
+        "LightVibrant": {
+          "rgb": [
+            252,
+            219,
+            193
+          ],
+          "population": 839
+        },
+        "Muted": {
+          "rgb": [
+            153,
+            131,
+            113
+          ],
+          "population": 328
+        },
+        "DarkMuted": {
+          "rgb": [
+            92,
+            81,
+            71
+          ],
+          "population": 327
+        },
+        "LightMuted": {
+          "rgb": [
+            203,
+            179,
+            164
+          ],
+          "population": 35
+        }
+      },
+      "publishedBylines": [
+        {
+          "id": 1849774,
+          "name": "Lenny Rachitsky",
+          "handle": "lenny",
+          "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+          "bio": "Writing • Angel investing • Advising",
+          "profile_set_up_at": "2021-05-01T23:55:21.518Z",
+          "reader_installed_at": "2021-12-15T18:09:25.096Z",
+          "publicationUsers": [
+            {
+              "id": 247600,
+              "user_id": 1849774,
+              "publication_id": 10845,
+              "role": "admin",
+              "public": true,
+              "is_primary": true,
+              "publication": {
+                "id": 10845,
+                "name": "Lenny's Newsletter",
+                "subdomain": "lenny",
+                "custom_domain": "www.lennysnewsletter.com",
+                "custom_domain_optional": false,
+                "hero_text": "Deeply researched product, growth, and career advice for product leaders, founders, and ambitious builders.\n",
+                "logo_url": "https://substack-post-media.s3.amazonaws.com/public/images/441213db-4824-4e48-9d28-a3a18952cbfc_592x592.png",
+                "author_id": 1849774,
+                "primary_user_id": 1849774,
+                "theme_var_background_pop": "#f47c55",
+                "created_at": "2019-06-01T15:35:37.885Z",
+                "email_from_name": "Lenny's Newsletter",
+                "copyright": null,
+                "founding_plan_name": "Insider Tier",
+                "community_enabled": true,
+                "invite_only": false,
+                "payments_state": "enabled",
+                "language": null,
+                "explicit": false,
+                "homepage_type": "newspaper",
+                "is_personal_mode": false,
+                "logo_url_wide": "https://substack-post-media.s3.amazonaws.com/public/images/bddbc549-6822-4b19-b62d-c7f01616a73e_5376x1024.png"
+              }
+            }
+          ],
+          "twitter_screen_name": "lennysan",
+          "is_guest": false,
+          "bestseller_tier": 10000,
+          "status": {
+            "bestsellerTier": 10000,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+              "type": "bestseller",
+              "tier": 10000
+            },
+            "subscriber": null
+          }
+        }
+      ],
+      "reaction": null,
+      "reaction_count": 237,
+      "comment_count": 22,
+      "child_comment_count": 10,
+      "audio_items": [
+        {
+          "post_id": 224972682,
+          "voice_id": "en-US-AlloyTurboMultilingualNeural",
+          "audio_url": "https://substack-video.s3.amazonaws.com/video_upload/post/224972682/tts/09d3b984-7914-4f43-bb72-f7a7f33f7391/en-US-AlloyTurboMultilingualNeural.mp3",
+          "type": "tts",
+          "status": "completed"
+        }
+      ],
+      "is_geoblocked": false,
+      "is_editor_preview": false,
+      "hasCashtag": false
+    },
+    {
+      "id": 224206488,
+      "editor_v2": false,
+      "publication_id": 10845,
+      "title": "State of the tech job market: late 2026",
+      "social_title": null,
+      "search_engine_title": null,
+      "search_engine_description": null,
+      "type": "newsletter",
+      "slug": "state-of-the-tech-job-market-late",
+      "post_date": "2026-11-10T15:04:03.497Z",
+      "audience": "only_paid",
+      "podcast_duration": null,
+      "video_upload_id": null,
+      "podcast_upload_id": null,
+      "write_comment_permissions": "subscribers",
+      "should_send_free_preview": true,
+      "free_unlock_required": false,
+      "default_comment_sort": null,
+      "canonical_url": "https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late",
+      "section_id": null,
+      "top_exclusions": [],
+      "pins": [],
+      "is_section_pinned": false,
+      "section_slug": null,
+      "section_name": null,
+      "reactions": {
+        "❤": 462
+      },
+      "restacks": 46,
+      "restacked_post_id": null,
+      "restacked_post_slug": null,
+      "restacked_pub_name": null,
+      "restacked_pub_logo_url": null,
+      "subtitle": "PMs are winning, engineers are plateauing, designers are hurting, and the biggest AI hiring boom isn’t in software",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!-6sL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8be609d0-ed10-464c-8b94-d052d45956da_2912x1940.png",
+      "cover_image_is_square": false,
+      "cover_image_is_explicit": false,
+      "podcast_url": null,
+      "videoUpload": null,
+      "podcastFields": {
+        "post_id": 224206488,
+        "podcast_episode_number": null,
+        "podcast_season_number": null,
+        "podcast_episode_type": null,
+        "should_syndicate_to_other_feed": null,
+        "syndicate_to_section_id": null,
+        "hide_from_feed": false,
+        "free_podcast_url": null,
+        "free_podcast_duration": null,
+        "preview_contains_ad": false,
+        "was_imported_self_serve_sync": false,
+        "draft_free_podcast_url": null,
+        "draft_free_podcast_duration": null
+      },
+      "podcast_preview_upload_id": null,
+      "podcastUpload": null,
+      "podcastPreviewUpload": null,
+      "voiceover_upload_id": null,
+      "voiceoverUpload": null,
+      "has_voiceover": false,
+      "description": "PMs are winning, engineers are plateauing, designers are hurting, and the biggest AI hiring boom isn’t in software",
+      "body_json": null,
+      "body_html": null,
+      "has_dynamic_content": false,
+      "truncated_body_text": "👋 Hey there, I’m Lenny. Each week, I share deeply researched product, growth, and career advice. For more: Lenny’s Jobs | Lenny’s Podcast | Lennybot | How I AI | Become an AI-Native Builder and my other favorite AI/PM courses.",
+      "wordcount": 2172,
+      "post_preview_limit": 1000,
+      "language": "en",
+      "postTags": [
+        {
+          "id": "098d55d2-7f61-428b-a147-93a881ce423e",
+          "publication_id": 10845,
+          "name": "Career",
+          "slug": "career",
+          "hidden": false
+        }
+      ],
+      "teaser_post_eligible": true,
+      "postCountryBlocks": [],
+      "disable_drop_cap": false,
+      "cover_image_crop": null,
+      "headlineTest": null,
+      "coverImagePalette": {
+        "Vibrant": {
+          "rgb": [
+            249,
+            181,
+            33
+          ],
+          "population": 69
+        },
+        "DarkVibrant": {
+          "rgb": [
+            93,
+            66,
+            12
+          ],
+          "population": 33
+        },
+        "LightVibrant": {
+          "rgb": [
+            252,
+            196,
+            106
+          ],
+          "population": 10
+        },
+        "Muted": {
+          "rgb": [
+            150,
+            128,
+            109
+          ],
+          "population": 196
+        },
+        "DarkMuted": {
+          "rgb": [
+            62,
+            50,
+            40
+          ],
+          "population": 29
+        },
+        "LightMuted": {
+          "rgb": [
+            204,
+            166,
+            141
+          ],
+          "population": 88
+        }
+      },
+      "publishedBylines": [
+        {
+          "id": 1849774,
+          "name": "Lenny Rachitsky",
+          "handle": "lenny",
+          "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+          "bio": "Writing • Angel investing • Advising",
+          "profile_set_up_at": "2021-05-01T23:55:21.518Z",
+          "reader_installed_at": "2021-12-15T18:09:25.096Z",
+          "publicationUsers": [
+            {
+              "id": 247600,
+              "user_id": 1849774,
+              "publication_id": 10845,
+              "role": "admin",
+              "public": true,
+              "is_primary": true,
+              "publication": {
+                "id": 10845,
+                "name": "Lenny's Newsletter",
+                "subdomain": "lenny",
+                "custom_domain": "www.lennysnewsletter.com",
+                "custom_domain_optional": false,
+                "hero_text": "Deeply researched product, growth, and career advice for product leaders, founders, and ambitious builders.\n",
+                "logo_url": "https://substack-post-media.s3.amazonaws.com/public/images/441213db-4824-4e48-9d28-a3a18952cbfc_592x592.png",
+                "author_id": 1849774,
+                "primary_user_id": 1849774,
+                "theme_var_background_pop": "#f47c55",
+                "created_at": "2019-06-01T15:35:37.885Z",
+                "email_from_name": "Lenny's Newsletter",
+                "copyright": null,
+                "founding_plan_name": "Insider Tier",
+                "community_enabled": true,
+                "invite_only": false,
+                "payments_state": "enabled",
+                "language": null,
+                "explicit": false,
+                "homepage_type": "newspaper",
+                "is_personal_mode": false,
+                "logo_url_wide": "https://substack-post-media.s3.amazonaws.com/public/images/bddbc549-6822-4b19-b62d-c7f01616a73e_5376x1024.png"
+              }
+            }
+          ],
+          "twitter_screen_name": "lennysan",
+          "is_guest": false,
+          "bestseller_tier": 10000,
+          "status": {
+            "bestsellerTier": 10000,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+              "type": "bestseller",
+              "tier": 10000
+            },
+            "subscriber": null
+          }
+        }
+      ],
+      "reaction": null,
+      "reaction_count": 462,
+      "comment_count": 44,
+      "child_comment_count": 22,
+      "audio_items": [
+        {
+          "post_id": 224206488,
+          "voice_id": "en-US-AlloyTurboMultilingualNeural",
+          "audio_url": null,
+          "type": "tts",
+          "status": "paywalled"
+        }
+      ],
+      "is_geoblocked": false,
+      "hidden": true,
+      "tts_on_demand": false,
+      "vg_wort_pixel_url": null,
+      "is_editor_preview": false,
+      "hasCashtag": false
+    },
+    {
+      "id": 221810530,
+      "editor_v2": false,
+      "publication_id": 10845,
+      "title": "Lenny’s Newsletter holiday gift guide 2026",
+      "social_title": null,
+      "search_engine_title": null,
+      "search_engine_description": null,
+      "type": "newsletter",
+      "slug": "lennys-newsletter-holiday-gift-guide-057",
+      "post_date": "2026-11-03T14:45:33.089Z",
+      "audience": "only_paid",
+      "podcast_duration": null,
+      "video_upload_id": null,
+      "podcast_upload_id": null,
+      "write_comment_permissions": "subscribers",
+      "should_send_free_preview": true,
+      "free_unlock_required": false,
+      "default_comment_sort": null,
+      "canonical_url": "https://www.lennysnewsletter.com/p/lennys-newsletter-holiday-gift-guide-057",
+      "section_id": null,
+      "top_exclusions": [],
+      "pins": [],
+      "is_section_pinned": false,
+      "section_slug": null,
+      "section_name": null,
+      "reactions": {
+        "❤": 449
+      },
+      "restacks": 9,
+      "restacked_post_id": null,
+      "restacked_post_slug": null,
+      "restacked_pub_name": null,
+      "restacked_pub_logo_url": null,
+      "subtitle": "100+ gift ideas—all things I actually use, love, and recommend",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!TE3u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdfde823f-2bd0-4627-ad51-72f034b11907_1456x970.png",
+      "cover_image_is_square": false,
+      "cover_image_is_explicit": false,
+      "podcast_url": null,
+      "videoUpload": null,
+      "podcastFields": {
+        "post_id": 221810530,
+        "podcast_episode_number": null,
+        "podcast_season_number": null,
+        "podcast_episode_type": null,
+        "should_syndicate_to_other_feed": null,
+        "syndicate_to_section_id": null,
+        "hide_from_feed": false,
+        "free_podcast_url": null,
+        "free_podcast_duration": null,
+        "preview_contains_ad": false,
+        "was_imported_self_serve_sync": false,
+        "draft_free_podcast_url": null,
+        "draft_free_podcast_duration": null
+      },
+      "podcast_preview_upload_id": null,
+      "podcastUpload": null,
+      "podcastPreviewUpload": null,
+      "voiceover_upload_id": null,
+      "voiceoverUpload": null,
+      "has_voiceover": false,
+      "description": "100+ gift ideas—all things I actually use, love, and recommend",
+      "body_json": null,
+      "body_html": null,
+      "has_dynamic_content": false,
+      "truncated_body_text": "👋 Hey there, I’m Lenny. Each week, I share deeply researched product, growth, and career advice. For more: Lenny’s Jobs | Lenny’s Podcast | Lennybot | How I AI | AI/PM courses.",
+      "wordcount": 2770,
+      "post_preview_limit": 1000,
+      "language": "en",
+      "postTags": [
+        {
+          "id": "e3a7fb49-526e-4692-bfc4-7d3620f4a0ec",
+          "publication_id": 10845,
+          "name": "Gift guide",
+          "slug": "gift-guide",
+          "hidden": false
+        }
+      ],
+      "teaser_post_eligible": true,
+      "postCountryBlocks": [],
+      "disable_drop_cap": false,
+      "cover_image_crop": null,
+      "headlineTest": null,
+      "coverImagePalette": {
+        "Vibrant": {
+          "rgb": [
+            248,
+            174,
+            36
+          ],
+          "population": 396
+        },
+        "DarkVibrant": {
+          "rgb": [
+            89,
+            59,
+            20
+          ],
+          "population": 48
+        },
+        "LightVibrant": {
+          "rgb": [
+            252,
+            212,
+            180
+          ],
+          "population": 2652
+        },
+        "Muted": {
+          "rgb": [
+            148,
+            127,
+            110
+          ],
+          "population": 372
+        },
+        "DarkMuted": {
+          "rgb": [
+            95,
+            71,
+            50
+          ],
+          "population": 395
+        },
+        "LightMuted": {
+          "rgb": [
+            205,
+            182,
+            163
+          ],
+          "population": 204
+        }
+      },
+      "publishedBylines": [
+        {
+          "id": 1849774,
+          "name": "Lenny Rachitsky",
+          "handle": "lenny",
+          "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+          "bio": "Writing • Angel investing • Advising",
+          "profile_set_up_at": "2021-05-01T23:55:21.518Z",
+          "reader_installed_at": "2021-12-15T18:09:25.096Z",
+          "publicationUsers": [
+            {
+              "id": 247600,
+              "user_id": 1849774,
+              "publication_id": 10845,
+              "role": "admin",
+              "public": true,
+              "is_primary": true,
+              "publication": {
+                "id": 10845,
+                "name": "Lenny's Newsletter",
+                "subdomain": "lenny",
+                "custom_domain": "www.lennysnewsletter.com",
+                "custom_domain_optional": false,
+                "hero_text": "Deeply researched product, growth, and career advice for product leaders, founders, and ambitious builders.\n",
+                "logo_url": "https://substack-post-media.s3.amazonaws.com/public/images/441213db-4824-4e48-9d28-a3a18952cbfc_592x592.png",
+                "author_id": 1849774,
+                "primary_user_id": 1849774,
+                "theme_var_background_pop": "#f47c55",
+                "created_at": "2019-06-01T15:35:37.885Z",
+                "email_from_name": "Lenny's Newsletter",
+                "copyright": null,
+                "founding_plan_name": "Insider Tier",
+                "community_enabled": true,
+                "invite_only": false,
+                "payments_state": "enabled",
+                "language": null,
+                "explicit": false,
+                "homepage_type": "newspaper",
+                "is_personal_mode": false,
+                "logo_url_wide": "https://substack-post-media.s3.amazonaws.com/public/images/bddbc549-6822-4b19-b62d-c7f01616a73e_5376x1024.png"
+              }
+            }
+          ],
+          "twitter_screen_name": "lennysan",
+          "is_guest": false,
+          "bestseller_tier": 10000,
+          "status": {
+            "bestsellerTier": 10000,
+            "subscriberTier": 10,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+              "type": "bestseller",
+              "tier": 10000
+            },
+            "subscriber": null
+          }
+        },
+        {
+          "id": 92135998,
+          "name": "Michelle Rial",
+          "handle": "michellerial",
+          "photo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9bdab881-54bc-4975-8b4e-44731a7acd8f_1158x988.png",
+          "bio": "Overthinking every thing.",
+          "profile_set_up_at": "2022-10-09T18:29:24.035Z",
+          "reader_installed_at": "2024-06-23T10:33:42.773Z",
+          "is_guest": true,
+          "bestseller_tier": null,
+          "status": {
+            "bestsellerTier": null,
+            "subscriberTier": 5,
+            "leaderboard": null,
+            "vip": false,
+            "badge": {
+              "type": "subscriber",
+              "tier": 5,
+              "accent_colors": null
+            },
+            "subscriber": null
+          },
+          "primaryPublicationId": 257641,
+          "primaryPublicationName": "Overthinking Every Thing",
+          "primaryPublicationUrl": "https://michellerial.substack.com",
+          "primaryPublicationSubscribeUrl": "https://michellerial.substack.com/subscribe?"
+        }
+      ],
+      "reaction": null,
+      "reaction_count": 449,
+      "comment_count": 17,
+      "child_comment_count": 12,
+      "audio_items": [
+        {
+          "post_id": 221810530,
+          "voice_id": "en-US-AlloyTurboMultilingualNeural",
+          "audio_url": null,
+          "type": "tts",
+          "status": "paywalled"
+        }
+      ],
+      "is_geoblocked": false,
+      "hidden": true,
+      "tts_on_demand": false,
+      "vg_wort_pixel_url": null,
+      "is_editor_preview": false,
+      "hasCashtag": false
+    }
+  ],
+  "nextCursor": "eyJwb3N0X2RhdGUiOiIyMDI2LTExLTAzVDE0OjQ1OjMzLjA4OTU4NVoifQ=="
+}

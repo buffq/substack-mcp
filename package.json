@@ -1,0 +1,60 @@
+{
+  "name": "@buffq/substack-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "Fast, zero-API-key pure-HTTP Substack newsletters, posts, leaderboards, search, and author profiles CLI, ESM SDK, and local stdio MCP server with clean Markdown extraction.",
+  "license": "MIT",
+  "author": "buffq",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/buffq/substack-mcp.git"
+  },
+  "homepage": "https://github.com/buffq/substack-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/buffq/substack-mcp/issues"
+  },
+  "keywords": [
+    "substack",
+    "newsletter",
+    "newsletters",
+    "posts",
+    "markdown",
+    "leaderboard",
+    "rss",
+    "mcp",
+    "model-context-protocol",
+    "cli",
+    "sdk",
+    "pure-http",
+    "ai-agents",
+    "rag"
+  ],
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "substack-mcp": "bin/substack-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "LICENSE",
+    "README.md",
+    "README_CN.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "start": "node bin/substack-mcp.js serve",
+    "test": "node --test tests/*.test.js",
+    "test:live": "node --test tests/live-smoke.mjs"
+  },
+  "dependencies": {
+    "htmlparser2": "^10.0.0",
+    "zod": "^3.24.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

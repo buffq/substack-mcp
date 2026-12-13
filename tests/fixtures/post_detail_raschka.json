@@ -1,0 +1,347 @@
+{
+  "audience": "only_paid",
+  "audience_before_archived": null,
+  "canonical_url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+  "default_comment_sort": null,
+  "editor_v2": false,
+  "exempt_from_archive_paywall": false,
+  "free_unlock_required": false,
+  "id": 228966664,
+  "podcast_art_url": null,
+  "podcast_duration": null,
+  "podcast_preview_upload_id": null,
+  "podcast_upload_id": null,
+  "podcast_url": null,
+  "post_date": "2026-12-12T12:21:28.010Z",
+  "updated_at": "2026-12-12T15:05:30.842Z",
+  "publication_id": 1174659,
+  "search_engine_description": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+  "search_engine_title": null,
+  "section_id": null,
+  "should_send_free_preview": false,
+  "show_guest_bios": true,
+  "slug": "how-us-and-chinese-llms-build-on",
+  "social_title": "How US and Chinese LLMs Build on Each Other",
+  "subtitle": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+  "teaser_post_eligible": false,
+  "title": "How US and Chinese LLMs Build on Each Other",
+  "type": "newsletter",
+  "video_upload_id": null,
+  "write_comment_permissions": "only_paid",
+  "meter_type": "none",
+  "live_stream_id": null,
+  "is_published": true,
+  "restacks": 2,
+  "reactions": {
+    "❤": 17
+  },
+  "top_exclusions": [],
+  "pins": [],
+  "section_pins": [],
+  "has_shareable_clips": false,
+  "previous_post_slug": "understanding-positional-embeddings",
+  "next_post_slug": null,
+  "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/aa27c7c6-4692-4726-89af-2e7b01c74f43_2912x1632.png",
+  "cover_image_is_square": false,
+  "cover_image_is_explicit": false,
+  "videoUpload": null,
+  "podcastFields": {
+    "post_id": 228966664,
+    "podcast_episode_number": null,
+    "podcast_season_number": null,
+    "podcast_episode_type": null,
+    "should_syndicate_to_other_feed": null,
+    "syndicate_to_section_id": null,
+    "hide_from_feed": false,
+    "free_podcast_url": null,
+    "free_podcast_duration": null,
+    "preview_contains_ad": false,
+    "was_imported_self_serve_sync": false,
+    "draft_free_podcast_url": null,
+    "draft_free_podcast_duration": null
+  },
+  "podcastUpload": null,
+  "podcastPreviewUpload": null,
+  "voiceover_upload_id": null,
+  "voiceoverUpload": null,
+  "has_voiceover": false,
+  "description": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+  "body_html": "<p>In a short <a href=\"https://substack.com/@rasbt/note/c-393239969\">Note</a> on Substack, I recently wrote that US open-weight models wouldn’t be this good without Chinese open-weight models and vice versa. And proprietary models wouldn’t be this good (and cheap) without open-weight models.</p><p>In this article, I wanted to follow up on this post and analyze the contributions from each side in a bit more detail, one component at a time.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!B2RK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!B2RK!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png 424w, https://substackcdn.com/image/fetch/$s_!B2RK!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png 848w, https://substackcdn.com/image/fetch/$s_!B2RK!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png 1272w, https://substackcdn.com/image/fetch/$s_!B2RK!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png 1456w\" sizes=\"100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!B2RK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png\" width=\"1456\" height=\"1281\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/a8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:1281,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:&quot;&quot;,&quot;title&quot;:null,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:false,&quot;topImage&quot;:true,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!B2RK!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png 424w, https://substackcdn.com/image/fetch/$s_!B2RK!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png 848w, https://substackcdn.com/image/fetch/$s_!B2RK!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png 1272w, https://substackcdn.com/image/fetch/$s_!B2RK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png 1456w\" sizes=\"100vw\" fetchpriority=\"high\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><em>Figure 1. A timeline of architectural ideas shared by US and Chinese labs. Updated from my <a href=\"https://substack.com/@rasbt/note/c-393239969\">original chart</a>.</em></p><p>(Note that many people reached out asking about European models, and they are covered later in this article as well.)</p><p>Another point worth mentioning is that both the figure and the article focus on architectural components. I left out training techniques for two reasons. First, most labs don’t share their training techniques, so it would be harder to give proper credit and figure out how many models currently use each technique. Second, at approximately nine thousand words, this article is already one of the longest articles on my blog, and training techniques deserve a separate article (maybe some time in the future).</p><p>Before we begin, I’d like to clarify a few things about the figure above.</p><ul><li><p>A solid arrow means the later team cited the earlier work or documented using the component explicitly in their technical report.</p></li><li><p>I used dotted lines where I found the same idea in two models but couldn’t establish a direct connection. For example, Primer and Kimi Linear both apply short convolutions to the queries, keys, and values. The Kimi Linear authors actually cite Gated DeltaNet for this (see Section 4). The solid arrow from Longformer to MiMo-V2-Flash indicates that Xiaomi cites Longformer for sliding-window attention.</p></li><li><p>The connections are not exhaustive. For instance, I tried to focus on drawing the connections from the earliest appearance of a component or design on one side (in either a paper or an open-weight model) to the other side. However, the plots below show how common these components are among the models in my <a href=\"https://sebastianraschka.com/llm-architecture-gallery/\">LLM Architecture Gallery</a>.</p></li></ul><p>In the following sections, I will discuss each concept and connection in a bit more detail.</p><h2>1. Rotary position embeddings (RoPE)</h2><p>Let’s start from the top and briefly cover RoPE. I think it’s fair to skip the original transformer design and the first GPT architecture itself, since I’ve covered them many times before. (For a detailed discussion of the original GPT architecture, my book <a href=\"https://amzn.to/4fqvn0D\">Build a Large Language Model (From Scratch)</a> might be the best place to start.)</p><p>Technically, the looped transformer design comes a bit earlier on the timeline, as shown in the figure below, but since looped transformers were a niche topic in 2018 and have only recently gained popularity, we will revisit them later in Section 13.</p><div class=\"captioned-image-container\"><figure><div class=\"image-link image2\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!5DnV!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa927192a-eb01-4535-a0aa-30e3434234c0_3490x794.png 424w, https://substackcdn.com/image/fetch/$s_!5DnV!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa927192a-eb01-4535-a0aa-30e3434234c0_3490x794.png 848w, https://substackcdn.com/image/fetch/$s_!5DnV!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa927192a-eb01-4535-a0aa-30e3434234c0_3490x794.png 1272w, https://substackcdn.com/image/fetch/$s_!5DnV!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa927192a-eb01-4535-a0aa-30e3434234c0_3490x794.png 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!5DnV!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa927192a-eb01-4535-a0aa-30e3434234c0_3490x794.png\" width=\"1456\" height=\"331\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/a927192a-eb01-4535-a0aa-30e3434234c0_3490x794.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:331,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:&quot;&quot;,&quot;title&quot;:null,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!5DnV!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa927192a-eb01-4535-a0aa-30e3434234c0_3490x794.png 424w, https://substackcdn.com/image/fetch/$s_!5DnV!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa927192a-eb01-4535-a0aa-30e3434234c0_3490x794.png 848w, https://substackcdn.com/image/fetch/$s_!5DnV!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa927192a-eb01-4535-a0aa-30e3434234c0_3490x794.png 1272w, https://substackcdn.com/image/fetch/$s_!5DnV!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa927192a-eb01-4535-a0aa-30e3434234c0_3490x794.png 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div></div></div></div></figure></div><p><em>Figure 2. RoPE from RoFormer to LLaMA.</em></p><p>My previous article, <a href=\"https://magazine.sebastianraschka.com/p/understanding-positional-embeddings\">Understanding Positional Embeddings in Modern LLMs</a>, covered RoPE and the relevant background in detail (about 10,000 words). So, I hope you will forgive me if I keep the explanation short here.</p><p>RoPE, in short, is about adding explicit positional information into the attention mechanism. Suppose one token is at position 5 and (as query) looks back at a token at position 2. Now, let’s add 3 tokens at the beginning (e.g., think adding a system prompt). We are then at position 8 looking back at position 5. In both cases, the two tokens are 3 positions apart (8 - 5 = 5 - 2 = 3). In other words, the relative distance is the same one that enters the attention score via RoPE.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!zCvs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3dd1645-4339-476f-87b0-413803705814_2022x2517.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!zCvs!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3dd1645-4339-476f-87b0-413803705814_2022x2517.png 424w, https://substackcdn.com/image/fetch/$s_!zCvs!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3dd1645-4339-476f-87b0-413803705814_2022x2517.png 848w, https://substackcdn.com/image/fetch/$s_!zCvs!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3dd1645-4339-476f-87b0-413803705814_2022x2517.png 1272w, https://substackcdn.com/image/fetch/$s_!zCvs!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3dd1645-4339-476f-87b0-413803705814_2022x2517.png 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!zCvs!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3dd1645-4339-476f-87b0-413803705814_2022x2517.png\" width=\"413\" height=\"513.9807692307693\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/e3dd1645-4339-476f-87b0-413803705814_2022x2517.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:1812,&quot;width&quot;:1456,&quot;resizeWidth&quot;:413,&quot;bytes&quot;:null,&quot;alt&quot;:&quot;&quot;,&quot;title&quot;:null,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!zCvs!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3dd1645-4339-476f-87b0-413803705814_2022x2517.png 424w, https://substackcdn.com/image/fetch/$s_!zCvs!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3dd1645-4339-476f-87b0-413803705814_2022x2517.png 848w, https://substackcdn.com/image/fetch/$s_!zCvs!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3dd1645-4339-476f-87b0-413803705814_2022x2517.png 1272w, https://substackcdn.com/image/fetch/$s_!zCvs!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3dd1645-4339-476f-87b0-413803705814_2022x2517.png 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><em>Figure 3. Where MiniMax-M3 applies RoPE. From my <a href=\"https://magazine.sebastianraschka.com/p/understanding-positional-embeddings\">guide to positional embeddings</a>.</em></p><p>Jianlin Su and colleagues, who proposed RoPE in the <a href=\"https://arxiv.org/abs/2104.09864\">RoFormer paper</a> back in 2021, applied a rotation to pairs of features in each query and key. How much we rotate a given pair depends on the position of the token. And each pair has its own rotation rate.</p><p><a href=\"https://arxiv.org/abs/2302.13971\">The original LLaMA paper</a> explicitly credits RoFormer for this idea and design. That’s the first China-to-US arrow in the chart, where it shows a US lab adopting a method from China for an open-weight model (all authors of the RoFormer paper were affiliated with Zhuiyi Technology Co., Ltd. in Shenzhen). (For completeness, <a href=\"https://arxiv.org/abs/2204.06745\">EleutherAI’s GPT-NeoX-20B</a> already used RoPE in 2022, before LLaMA came out.)</p><p>Today, almost every transformer-based LLM uses RoPE (see my <a href=\"https://sebastianraschka.com/llm-architecture-gallery/\">LLM Architecture Gallery</a> if you want to inspect them).</p><p>Instead of providing a large list of all the architectures that include it, let’s try the inverse: As far as I know, the only notable transformer-based LLM architecture that is NOT using RoPE is <a href=\"https://sebastianraschka.com/llm-architecture-gallery/models/inkling-2-small/\">Inkling 2 Small</a>, which uses a learned relative-position bias. (See my <a href=\"https://magazine.sebastianraschka.com/p/understanding-positional-embeddings\">RoPE article</a> for details.)</p><p></p>",
+  "has_dynamic_content": false,
+  "truncated_body_text": "In a short Note on Substack, I recently wrote that US open-weight models wouldn’t be this good without Chinese open-weight models and vice versa. And proprietary models wouldn’t be this good (and cheap) without open-weight models.",
+  "wordcount": 8563,
+  "post_preview_limit": 1000,
+  "language": "en",
+  "postTags": [
+    {
+      "id": "54dd84b0-00df-4ba2-ad30-8fc0843a01b8",
+      "publication_id": 1174659,
+      "name": "OpenAI",
+      "slug": "openai",
+      "hidden": false
+    },
+    {
+      "id": "5572d8cb-4cb7-4c59-935b-2c6481bea91e",
+      "publication_id": 1174659,
+      "name": "Paid Articles",
+      "slug": "paid-articles",
+      "hidden": false
+    },
+    {
+      "id": "5977ee7a-78a0-4cf4-b791-367f65e2d0e5",
+      "publication_id": 1174659,
+      "name": "LLM Research",
+      "slug": "llm-research",
+      "hidden": false
+    },
+    {
+      "id": "5cf0ea83-392e-495a-9745-dc0aaa7f7d4f",
+      "publication_id": 1174659,
+      "name": "Reasoning Models",
+      "slug": "reasoning-models",
+      "hidden": false
+    },
+    {
+      "id": "5e263784-abbd-4549-a8c3-69a981a6c7f2",
+      "publication_id": 1174659,
+      "name": "AI",
+      "slug": "ai",
+      "hidden": false
+    },
+    {
+      "id": "6e0b1665-018b-43ee-a244-f438573378e1",
+      "publication_id": 1174659,
+      "name": "Attention",
+      "slug": "attention",
+      "hidden": false
+    },
+    {
+      "id": "6fc1db5b-5505-4e83-8cc9-00977c4f24e3",
+      "publication_id": 1174659,
+      "name": "AI Research",
+      "slug": "ai-research",
+      "hidden": false
+    },
+    {
+      "id": "9e17a4ee-db57-4ead-a40d-e6a0628c8331",
+      "publication_id": 1174659,
+      "name": "GPT",
+      "slug": "gpt",
+      "hidden": false
+    },
+    {
+      "id": "c396248a-8283-4a1c-90cb-4cc6677a0260",
+      "publication_id": 1174659,
+      "name": "Large language models",
+      "slug": "large-language-models",
+      "hidden": false
+    },
+    {
+      "id": "d363cca5-e117-4aed-8ef4-0c07863fea32",
+      "publication_id": 1174659,
+      "name": "LLMs",
+      "slug": "llms",
+      "hidden": false
+    },
+    {
+      "id": "e5e6165c-1439-4aa6-9ca4-3dc966fe7a1b",
+      "publication_id": 1174659,
+      "name": "Selected articles",
+      "slug": "start-here",
+      "hidden": false
+    },
+    {
+      "id": "e904cab3-967f-4c2e-bda2-b44d159bc31d",
+      "publication_id": 1174659,
+      "name": "Open-Source",
+      "slug": "open-source",
+      "hidden": false
+    }
+  ],
+  "postCountryBlocks": [],
+  "disable_drop_cap": false,
+  "cover_image_crop": null,
+  "headlineTest": null,
+  "coverImagePalette": {
+    "Vibrant": {
+      "rgb": [
+        182,
+        79,
+        75
+      ],
+      "population": 24
+    },
+    "DarkVibrant": {
+      "rgb": [
+        94.33992094861662,
+        40.35652173913042,
+        38.260079051383386
+      ],
+      "population": 0
+    },
+    "LightVibrant": {
+      "rgb": [
+        178,
+        200,
+        220
+      ],
+      "population": 134
+    },
+    "Muted": {
+      "rgb": [
+        100,
+        164,
+        146
+      ],
+      "population": 6
+    },
+    "DarkMuted": {
+      "rgb": [
+        65,
+        76,
+        79
+      ],
+      "population": 128
+    },
+    "LightMuted": {
+      "rgb": [
+        216,
+        184,
+        182
+      ],
+      "population": 72
+    }
+  },
+  "publishedBylines": [
+    {
+      "id": 27393275,
+      "name": "Sebastian Raschka, PhD",
+      "handle": "rasbt",
+      "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F61f4c017-506f-4e9b-a24f-76340dad0309_800x800.jpeg",
+      "bio": "I'm an LLM research engineer 10+ years of experience in artificial intelligence. My expertise lies in AI & LLM research focusing on code-driven implementations. I am also the author of \"Build a Large Language Model From Scratch\" (amzn.to/4fqvn0D).",
+      "profile_set_up_at": "2022-10-09T16:19:59.744Z",
+      "reader_installed_at": "2022-11-07T19:56:32.128Z",
+      "publicationUsers": [
+        {
+          "id": 1127862,
+          "user_id": 27393275,
+          "publication_id": 1174659,
+          "role": "admin",
+          "public": true,
+          "is_primary": true,
+          "publication": {
+            "id": 1174659,
+            "name": "Ahead of AI",
+            "subdomain": "sebastianraschka",
+            "custom_domain": "magazine.sebastianraschka.com",
+            "custom_domain_optional": false,
+            "hero_text": "I write Ahead of AI to help you keep up with machine learning research. I focus on large language models, picking out the developments I think are worth your time and explaining them in enough depth for you to use the ideas in your own work.",
+            "logo_url": "https://substack-post-media.s3.amazonaws.com/public/images/49f25d0a-212b-4853-8bcb-128d0a3edbbf_1196x1196.png",
+            "author_id": 27393275,
+            "primary_user_id": 27393275,
+            "theme_var_background_pop": "#2096FF",
+            "created_at": "2022-11-04T18:30:05.217Z",
+            "email_from_name": null,
+            "copyright": "Raschka AI Research (RAIR) Lab LLC",
+            "founding_plan_name": "Founding plan",
+            "community_enabled": true,
+            "invite_only": false,
+            "payments_state": "enabled",
+            "language": null,
+            "explicit": false,
+            "homepage_type": "newspaper",
+            "is_personal_mode": false,
+            "logo_url_wide": "https://substack-post-media.s3.amazonaws.com/public/images/5083e6d3-fbc9-4870-95b9-6e85d02f62a6_9366x2023.png"
+          }
+        }
+      ],
+      "twitter_screen_name": "rasbt",
+      "is_guest": false,
+      "bestseller_tier": 1000,
+      "status": {
+        "bestsellerTier": 1000,
+        "subscriberTier": 1,
+        "leaderboard": null,
+        "vip": false,
+        "badge": {
+          "type": "bestseller",
+          "tier": 1000
+        },
+        "subscriber": null
+      }
+    }
+  ],
+  "reaction": null,
+  "reaction_count": 17,
+  "comment_count": 0,
+  "child_comment_count": 0,
+  "audio_items": [
+    {
+      "post_id": 228966664,
+      "voice_id": "en-US-OnyxTurboMultilingualNeural",
+      "audio_url": null,
+      "type": "tts",
+      "status": "paywalled"
+    }
+  ],
+  "tts_on_demand": false,
+  "vg_wort_pixel_url": null,
+  "is_geoblocked": false,
+  "sponsorshipEditionBanner": null,
+  "hidden": true,
+  "is_editor_preview": false,
+  "hasCashtag": false,
+  "unlockedWithIP": false,
+  "unlockedWithCampaign": false,
+  "themeVariables": {
+    "color_theme_bg_pop": "#c5030c",
+    "background_pop": "#c5030c",
+    "color_theme_bg_web": null,
+    "cover_bg_color": "#FFFFFF",
+    "cover_bg_color_secondary": "#f0f0f0",
+    "background_pop_darken": "#ac030a",
+    "print_on_pop": "#ffffff",
+    "color_theme_bg_pop_darken": "#ac030a",
+    "color_theme_print_on_pop": "#ffffff",
+    "color_theme_bg_pop_20": "rgba(197, 3, 12, 0.2)",
+    "color_theme_bg_pop_30": "rgba(197, 3, 12, 0.3)",
+    "print_pop": "#c5030c",
+    "color_theme_accent": "#c5030c",
+    "cover_print_primary": "#363737",
+    "cover_print_secondary": "#757575",
+    "cover_print_tertiary": "#b6b6b6",
+    "cover_border_color": "#c5030c",
+    "font_family_body_preset": "'SF Pro Display', -apple-system, system-ui, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+    "font_weight_body_preset": 400,
+    "font_preset_body": "sans",
+    "home_hero": "newspaper",
+    "home_posts": "custom",
+    "web_bg_color": "#ffffff",
+    "background_contrast_1": "#f0f0f0",
+    "background_contrast_2": "#dddddd",
+    "background_contrast_3": "#b7b7b7",
+    "background_contrast_4": "#929292",
+    "background_contrast_5": "#515151",
+    "color_theme_bg_contrast_1": "#f0f0f0",
+    "color_theme_bg_contrast_2": "#dddddd",
+    "color_theme_bg_contrast_3": "#b7b7b7",
+    "color_theme_bg_contrast_4": "#929292",
+    "color_theme_bg_contrast_5": "#515151",
+    "color_theme_bg_elevated": "#ffffff",
+    "color_theme_bg_elevated_secondary": "#f0f0f0",
+    "color_theme_bg_elevated_tertiary": "#dddddd",
+    "color_theme_detail": "#e6e6e6",
+    "background_contrast_pop": "rgba(197, 3, 12, 0.4)",
+    "color_theme_bg_contrast_pop": "rgba(197, 3, 12, 0.4)",
+    "theme_bg_is_dark": "0",
+    "print_on_web_bg_color": "#363737",
+    "print_secondary_on_web_bg_color": "#868787",
+    "background_pop_rgb": "197, 3, 12",
+    "color_theme_bg_pop_rgb": "197, 3, 12",
+    "color_theme_accent_rgb": "197, 3, 12"
+  },
+  "comments": [],
+  "oneOffUnlockOffer": {
+    "eligible": false
+  }
+}

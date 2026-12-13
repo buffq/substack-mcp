@@ -1,0 +1,570 @@
+{
+  "id": 423926462,
+  "name": "Lenny Rachitsky",
+  "handle": "lennyrachitsky",
+  "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/28ba9799-74b7-4a84-959e-8da66090324b_1238x1240.png",
+  "bio": "",
+  "profile_set_up_at": "2025-12-09T22:57:39.435Z",
+  "reader_installed_at": "2025-12-09T22:57:15.245Z",
+  "tos_accepted_at": null,
+  "profile_disabled": false,
+  "userLinks": [],
+  "publicationUsers": [
+    {
+      "id": 7457695,
+      "user_id": 423926462,
+      "publication_id": 7307954,
+      "role": "admin",
+      "public": true,
+      "is_primary": true,
+      "publication": {
+        "id": 7307954,
+        "name": "Lenny Rachitsky",
+        "subdomain": "lennyrachitsky",
+        "custom_domain": null,
+        "custom_domain_optional": false,
+        "hero_text": "",
+        "logo_url": "https://substack-post-media.s3.amazonaws.com/public/images/28ba9799-74b7-4a84-959e-8da66090324b_1238x1240.png",
+        "author_id": 423926462,
+        "primary_user_id": 423926462,
+        "theme_var_background_pop": "#FF6719",
+        "created_at": "2025-12-17T22:59:36.981Z",
+        "email_from_name": null,
+        "copyright": "Lenny Rachitsky",
+        "founding_plan_name": null,
+        "community_enabled": true,
+        "invite_only": false,
+        "payments_state": "disabled",
+        "language": null,
+        "explicit": false,
+        "homepage_type": "profile",
+        "is_personal_mode": true,
+        "logo_url_wide": null,
+        "author": {
+          "id": 423926462,
+          "name": "Lenny Rachitsky",
+          "handle": "lennyrachitsky",
+          "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/28ba9799-74b7-4a84-959e-8da66090324b_1238x1240.png",
+          "bio": null,
+          "profile_set_up_at": "2025-12-09T22:57:39.435Z",
+          "reader_installed_at": "2025-12-09T22:57:15.245Z"
+        },
+        "primaryUser": {
+          "id": 423926462,
+          "name": "Lenny Rachitsky",
+          "handle": "lennyrachitsky",
+          "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/28ba9799-74b7-4a84-959e-8da66090324b_1238x1240.png",
+          "bio": null,
+          "profile_set_up_at": "2025-12-09T22:57:39.435Z",
+          "reader_installed_at": "2025-12-09T22:57:15.245Z"
+        },
+        "displayProfile": {
+          "userId": 423926462,
+          "name": "Lenny Rachitsky",
+          "handle": "lennyrachitsky",
+          "photo_url": "https://substackcdn.com/image/fetch/$s_!AQgR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F28ba9799-74b7-4a84-959e-8da66090324b_1238x1240.png"
+        }
+      }
+    }
+  ],
+  "theme": {
+    "colors": {
+      "accent": {
+        "name": "#FF6719",
+        "primary": {
+          "r": 255,
+          "g": 103,
+          "b": 25,
+          "a": 1
+        },
+        "primary_hover": {
+          "r": 255,
+          "g": 86,
+          "b": 0,
+          "a": 1
+        },
+        "primary_elevated": {
+          "r": 255,
+          "g": 103,
+          "b": 25,
+          "a": 1
+        },
+        "secondary": {
+          "r": 255,
+          "g": 103,
+          "b": 25,
+          "a": 1
+        },
+        "contrast": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "bg": {
+          "r": 255,
+          "g": 103,
+          "b": 25,
+          "a": 0.2
+        },
+        "bg_hover": {
+          "r": 255,
+          "g": 103,
+          "b": 25,
+          "a": 0.3
+        },
+        "dark": {
+          "primary": {
+            "r": 255,
+            "g": 103,
+            "b": 25,
+            "a": 1
+          },
+          "primary_hover": {
+            "r": 255,
+            "g": 132,
+            "b": 73,
+            "a": 1
+          },
+          "primary_elevated": {
+            "r": 255,
+            "g": 132,
+            "b": 73,
+            "a": 1
+          },
+          "secondary": {
+            "r": 255,
+            "g": 103,
+            "b": 25,
+            "a": 0.2
+          },
+          "contrast": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 1
+          },
+          "bg": {
+            "r": 255,
+            "g": 103,
+            "b": 25,
+            "a": 0.2
+          },
+          "bg_hover": {
+            "r": 255,
+            "g": 103,
+            "b": 25,
+            "a": 0.3
+          }
+        }
+      },
+      "fg": {
+        "primary": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.8
+        },
+        "secondary": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.5
+        },
+        "tertiary": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.3
+        },
+        "accent": {
+          "r": 213,
+          "g": 66,
+          "b": 0,
+          "a": 1
+        },
+        "dark": {
+          "primary": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 0.9
+          },
+          "secondary": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 0.6
+          },
+          "tertiary": {
+            "r": 255,
+            "g": 255,
+            "b": 255,
+            "a": 0.4
+          },
+          "accent": {
+            "r": 255,
+            "g": 103,
+            "b": 25,
+            "a": 1
+          }
+        }
+      },
+      "bg": {
+        "name": "None",
+        "hue": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "tint": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0
+        },
+        "primary": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "primary_hover": {
+          "r": 250,
+          "g": 250,
+          "b": 250,
+          "a": 1
+        },
+        "primary_elevated": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "secondary": {
+          "r": 238,
+          "g": 238,
+          "b": 238,
+          "a": 1
+        },
+        "secondary_elevated": {
+          "r": 219,
+          "g": 219,
+          "b": 219,
+          "a": 1
+        },
+        "tertiary": {
+          "r": 219,
+          "g": 219,
+          "b": 219,
+          "a": 1
+        },
+        "quaternary": {
+          "r": 182,
+          "g": 182,
+          "b": 182,
+          "a": 1
+        },
+        "dark": {
+          "primary": {
+            "r": 22,
+            "g": 23,
+            "b": 24,
+            "a": 1
+          },
+          "primary_hover": {
+            "r": 27,
+            "g": 28,
+            "b": 29,
+            "a": 1
+          },
+          "primary_elevated": {
+            "r": 27,
+            "g": 28,
+            "b": 29,
+            "a": 1
+          },
+          "secondary": {
+            "r": 35,
+            "g": 37,
+            "b": 37,
+            "a": 1
+          },
+          "secondary_elevated": {
+            "r": 41.35899397549579,
+            "g": 43.405356429195315,
+            "b": 43.40489285041963,
+            "a": 1
+          },
+          "tertiary": {
+            "r": 54,
+            "g": 55,
+            "b": 55,
+            "a": 1
+          },
+          "quaternary": {
+            "r": 90,
+            "g": 91,
+            "b": 91,
+            "a": 1
+          }
+        }
+      },
+      "is_dark": false
+    }
+  },
+  "subscriptions": [
+    {
+      "user_id": 423926462,
+      "id": 1085263554,
+      "visibility": "public",
+      "membership_state": "free_signup",
+      "type": null,
+      "is_founding": false,
+      "publication": {
+        "id": 1,
+        "name": "On Substack",
+        "subdomain": "on",
+        "custom_domain": null,
+        "custom_domain_optional": false,
+        "hero_text": "Resources, stories, and news for the writers, podcasters, musicians, video creators, and culture makers publishing on Substack. ",
+        "logo_url": "https://substack-post-media.s3.amazonaws.com/public/images/29d14a4b-a2da-47fa-9031-0853099b7fe6_1280x1280.png",
+        "author_id": 41856304,
+        "primary_user_id": 41856304,
+        "theme_var_background_pop": "#FF6719",
+        "created_at": "2017-12-12T04:37:34.302Z",
+        "email_from_name": "Substack",
+        "copyright": "Substack",
+        "founding_plan_name": "Founding Member",
+        "community_enabled": true,
+        "invite_only": false,
+        "payments_state": "disabled",
+        "language": null,
+        "explicit": false,
+        "homepage_type": "newspaper",
+        "is_personal_mode": false,
+        "logo_url_wide": null,
+        "author": {
+          "id": 41856304,
+          "name": "Substack Team",
+          "handle": "substackteam",
+          "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a0cc9b93-5469-46f3-b2c9-ee0392b93a64_1000x1000.png",
+          "bio": "Resources, news, and stories for @Substack writers and creators.",
+          "profile_set_up_at": "2022-06-16T19:10:43.399Z",
+          "reader_installed_at": "2022-10-28T15:33:47.314Z"
+        },
+        "theme": {
+          "publication_id": 1,
+          "background_pop_color": "#FF6719",
+          "cover_bg_color": "#ffffff",
+          "web_bg_color": "#ffffff",
+          "color_links": null,
+          "font_preset_heading": "fancy_serif",
+          "font_preset_body": "fancy_serif",
+          "font_family_headings": null,
+          "font_family_body": null,
+          "font_family_ui": null,
+          "font_size_body_desktop": null,
+          "print_secondary": null,
+          "custom_css_web": null,
+          "custom_css_email": null,
+          "home_hero": "feature-media",
+          "home_posts": "custom",
+          "home_show_top_posts": false,
+          "hide_images_from_list": false,
+          "home_hero_alignment": "left",
+          "home_hero_show_podcast_links": true,
+          "default_post_header_variant": null,
+          "custom_header": {
+            "layout": "stacked",
+            "navStyle": "text",
+            "navPosition": "bottom",
+            "backgroundColor": "#fafafa",
+            "wordmarkLogoSize": 61
+          },
+          "custom_footer": {
+            "layout": "default",
+            "backgroundColor": null,
+            "publicationNameSize": 50,
+            "showPublicationName": true,
+            "publicationNameStyle": "text",
+            "publicationNamePosition": "bottom",
+            "publicationNameBackgroundColor": null
+          },
+          "social_media_links": null,
+          "font_options": null,
+          "section_template": null,
+          "custom_subscribe": null,
+          "design_template": null,
+          "design_template_options": null,
+          "cursor_url": null
+        },
+        "primaryUser": {
+          "id": 41856304,
+          "name": "Substack Team",
+          "handle": "substackteam",
+          "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/a0cc9b93-5469-46f3-b2c9-ee0392b93a64_1000x1000.png",
+          "bio": "Resources, news, and stories for @Substack writers and creators.",
+          "profile_set_up_at": "2022-06-16T19:10:43.399Z",
+          "reader_installed_at": "2022-10-28T15:33:47.314Z"
+        },
+        "displayProfile": {
+          "userId": 41856304,
+          "name": "Substack Team",
+          "handle": "substackteam",
+          "photo_url": "https://substackcdn.com/image/fetch/$s_!_gXu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa0cc9b93-5469-46f3-b2c9-ee0392b93a64_1000x1000.png"
+        }
+      }
+    },
+    {
+      "user_id": 423926462,
+      "id": 1074946939,
+      "visibility": "public",
+      "membership_state": "free_signup",
+      "type": null,
+      "is_founding": false,
+      "publication": {
+        "id": 737237,
+        "name": "The Substack Post",
+        "subdomain": "post",
+        "custom_domain": null,
+        "custom_domain_optional": false,
+        "hero_text": "A guide to the creators and stories shaping culture",
+        "logo_url": "https://substack-post-media.s3.amazonaws.com/public/images/e1e216fe-08f1-48b3-9a5f-16910b271b1c_300x300.png",
+        "author_id": 81309935,
+        "primary_user_id": 81309935,
+        "theme_var_background_pop": "#FF0000",
+        "created_at": "2022-02-07T18:50:04.434Z",
+        "email_from_name": "The Substack Post",
+        "copyright": "Substack",
+        "founding_plan_name": null,
+        "community_enabled": true,
+        "invite_only": false,
+        "payments_state": "disabled",
+        "language": null,
+        "explicit": false,
+        "homepage_type": "newspaper",
+        "is_personal_mode": false,
+        "logo_url_wide": "https://substack-post-media.s3.amazonaws.com/public/images/0b61aa96-590f-4640-902f-5b3d06413eb1_1351x367.png",
+        "author": {
+          "id": 81309935,
+          "name": "Substack",
+          "handle": "substack",
+          "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/48c897d0-b43a-44af-a63f-fa6159c1cf5b_1000x1000.png",
+          "bio": "The subscription network for independent writers and creators.",
+          "profile_set_up_at": "2022-03-01T19:56:25.066Z",
+          "reader_installed_at": "2024-09-18T16:56:59.562Z"
+        },
+        "theme": {
+          "publication_id": 737237,
+          "background_pop_color": "#FF7731",
+          "cover_bg_color": "#fafafa",
+          "web_bg_color": "#fafafa",
+          "color_links": null,
+          "font_preset_heading": "fancy_serif",
+          "font_preset_body": "fancy_serif",
+          "font_family_headings": null,
+          "font_family_body": null,
+          "font_family_ui": null,
+          "font_size_body_desktop": null,
+          "print_secondary": null,
+          "custom_css_web": null,
+          "custom_css_email": null,
+          "home_hero": "feature-media",
+          "home_posts": "custom",
+          "home_show_top_posts": true,
+          "hide_images_from_list": false,
+          "home_hero_alignment": "left",
+          "home_hero_show_podcast_links": true,
+          "default_post_header_variant": null,
+          "custom_header": {
+            "layout": "stacked",
+            "navStyle": "buttons",
+            "navPosition": "bottom",
+            "backgroundColor": "#fafafa",
+            "wordmarkLogoSize": 48
+          },
+          "custom_footer": null,
+          "social_media_links": null,
+          "font_options": null,
+          "section_template": null,
+          "custom_subscribe": null,
+          "design_template": null,
+          "design_template_options": null,
+          "cursor_url": null
+        },
+        "primaryUser": {
+          "id": 81309935,
+          "name": "Substack",
+          "handle": "substack",
+          "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/48c897d0-b43a-44af-a63f-fa6159c1cf5b_1000x1000.png",
+          "bio": "The subscription network for independent writers and creators.",
+          "profile_set_up_at": "2022-03-01T19:56:25.066Z",
+          "reader_installed_at": "2024-09-18T16:56:59.562Z"
+        },
+        "displayProfile": {
+          "userId": 81309935,
+          "name": "Substack",
+          "handle": "substack",
+          "photo_url": "https://substackcdn.com/image/fetch/$s_!dilT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F48c897d0-b43a-44af-a63f-fa6159c1cf5b_1000x1000.png"
+        }
+      }
+    }
+  ],
+  "subscriptionsTruncated": false,
+  "hasGuestPost": false,
+  "primaryPublication": {
+    "id": 7307954,
+    "subdomain": "lennyrachitsky",
+    "custom_domain_optional": false,
+    "name": "Lenny Rachitsky",
+    "author_id": 423926462,
+    "primary_user_id": 423926462,
+    "user_id": 423926462,
+    "handles_enabled": false,
+    "explicit": false,
+    "is_personal_mode": false,
+    "payments_state": "disabled",
+    "pledges_enabled": true,
+    "ios_app_payments_enabled": false,
+    "has_reply_rules": false
+  },
+  "max_pub_tier": 1,
+  "hasPosts": false,
+  "hasActivity": false,
+  "hasLikes": false,
+  "primaryPublicationPodcastTabInfo": null,
+  "primaryPublicationChatEnabled": false,
+  "rough_num_free_subscribers_int": 10,
+  "rough_num_free_subscribers": "Tens",
+  "bestseller_badge_disabled": false,
+  "bestseller_tier": null,
+  "subscriberCountString": "77 subscribers",
+  "subscriberCount": "77",
+  "subscriberCountNumber": 77,
+  "hasHiddenPublicationUsers": false,
+  "visibleSubscriptionsCount": 2,
+  "followerCount": 110,
+  "slug": "lenny-rachitsky",
+  "primaryPublicationIsPledged": false,
+  "primaryPublicationRecommendationCount": 0,
+  "primaryPublicationRecommendationListCount": 0,
+  "recommendationListCount": 0,
+  "primaryPublicationSubscriptionState": "none",
+  "isSubscribed": false,
+  "isFollowing": false,
+  "followsViewer": false,
+  "can_dm": true,
+  "subdomainUrl": "https://lennyrachitsky.substack.com",
+  "isPersonalEligible": false,
+  "status": {
+    "bestsellerTier": null,
+    "subscriberTier": null,
+    "leaderboard": null,
+    "vip": false,
+    "badge": null,
+    "subscriber": null
+  },
+  "liveblogEnabled": false
+}
