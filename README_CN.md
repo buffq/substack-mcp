@@ -2,6 +2,8 @@
 
 **零 API Key、零无头浏览器、纯 HTTP 驱动的 Substack 专栏文章、付费畅销榜、全站搜索与作者档案 CLI、ESM SDK 与本地 Stdio MCP Server（内置流式 Markdown 清洗引擎）。**
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-buffq-substack-mcp-5318c082/badge.svg)](https://www.tensorblock.co/mcp/servers/github-buffq-substack-mcp-5318c082)
+
 [![npm version](https://img.shields.io/npm/v/%40buffq%2Fsubstack-mcp.svg)](https://www.npmjs.com/package/@buffq/substack-mcp)
 [![CI](https://github.com/buffq/substack-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/buffq/substack-mcp/actions/workflows/ci.yml)
 [![Node >=20](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
