@@ -2,6 +2,8 @@
 
 **Fast, zero-API-key pure-HTTP Substack Newsletters, Posts, Leaderboards, Search & Author Profiles CLI, ESM SDK, and Local Stdio MCP Server — with clean Markdown extraction.**
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-buffq-substack-mcp-5318c082/badge.svg)](https://www.tensorblock.co/mcp/servers/github-buffq-substack-mcp-5318c082)
+
 [![npm version](https://img.shields.io/npm/v/%40buffq%2Fsubstack-mcp.svg)](https://www.npmjs.com/package/@buffq/substack-mcp)
 [![CI](https://github.com/buffq/substack-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/buffq/substack-mcp/actions/workflows/ci.yml)
 [![Node >=20](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
